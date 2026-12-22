@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Ghost of Production Yet to Come</title>
+<style>
+@font-face{font-family:Fell;src:url(fonts/IMFellEnglish.woff2)}
+@font-face{font-family:FellSC;src:url(fonts/IMFellEnglishSC.woff2)}
+@font-face{font-family:Plex;src:url(fonts/IBMPlexMono.woff2)}
+:root{--night:#0e141c;--dusk:#1d2a38;--snow:#dfe6ea;--fog:#8fa0ad;--lamp:#f0b455;--dead:#c8503f;--spared:#7fb893;--stone:#77818a;--stone2:#59636c;--carve:#22292f}
+*{box-sizing:border-box;margin:0}html,body{height:100%}
+body{background:linear-gradient(#0a0f16,var(--night) 35%,var(--dusk) 78%,#2a3846);color:var(--snow);font-family:Fell,Georgia,serif;overflow:hidden}
+#snow{position:fixed;inset:0;pointer-events:none;z-index:5}
+header{position:absolute;top:4vh;left:0;right:0;text-align:center;z-index:3}
+h1{font:400 clamp(15px,1.5vw,28px) FellSC,serif;letter-spacing:.06em;color:var(--fog)}
+#date{font:400 clamp(56px,10.5vw,200px)/1 Fell,serif;font-variant-numeric:tabular-nums lining-nums;margin-top:.8vh;transition:color .5s}
+#date.dead{color:var(--dead)}
+#state{font-size:clamp(17px,1.75vw,34px);min-height:1.4em;margin-top:.6vh;color:var(--fog)}
+#scene{position:absolute;inset:auto 0 0 0;height:62vh;width:100%}
+#ground{position:absolute;inset:auto 0 0 0;height:19vh;background:linear-gradient(#cfd9df,#9fb0bb);clip-path:polygon(0 26%,12% 14%,30% 22%,48% 8%,66% 16%,83% 2%,100% 12%,100% 100%,0 100%)}
+#shop{overflow:visible;position:absolute;left:4vw;bottom:13vh;width:25vw;min-width:230px}
+#shop .pane{fill:var(--lamp);transition:fill .5s}#shop .glow{fill:url(#g);transition:opacity .6s}
+#shop.dark .pane{fill:#1a222b}#shop.dark .glow{opacity:0}
+#shop .smoke{animation:puff 5s linear infinite;opacity:0}#shop.dark .smoke{display:none}.s2{animation-delay:1.7s!important}.s3{animation-delay:3.4s!important}
+@keyframes puff{0%{opacity:0;transform:translate(0,0) scale(.6)}20%{opacity:.4}100%{opacity:0;transform:translate(26px,-70px) scale(1.9)}}
+#wall{position:absolute;left:33vw;bottom:10vh;width:25vw;height:31vh}
+#bricks{position:absolute;right:0;bottom:0;width:7vw;height:74%}#bricks svg{width:100%;height:100%;display:block;overflow:visible}
+#pile{position:absolute;inset:0 7vw 1.5vh 0}
+.letter{position:absolute;width:2.5vw;height:1.65vw;background:#efe6d2;border-radius:1px;box-shadow:0 1px 2px #0006;transition:transform .75s cubic-bezier(.3,.1,.5,1)}
+.letter:before{content:"";position:absolute;inset:0;background:linear-gradient(to bottom right,transparent 48%,#b9ab8c 49%,#b9ab8c 52%,transparent 53%) left/50% 70% no-repeat,linear-gradient(to bottom left,transparent 48%,#b9ab8c 49%,#b9ab8c 52%,transparent 53%) right/50% 70% no-repeat}
+.letter.wire{background:#b7c7d4}.letter.wire:before{background:none;border:1px solid #6d8294;inset:18% 14%}
+#tally{position:absolute;left:26vw;width:40vw;bottom:2.2vh;text-align:center;color:#1b242c;font-size:clamp(14px,1.25vw,24px);line-height:1.25;z-index:3}
+#tally small{font:400 clamp(10px,.82vw,15px) Plex,monospace;display:block;color:#36444f}
+#yard{position:absolute;right:3vw;bottom:9.5vh;width:36vw;display:flex;gap:1.4vw;align-items:flex-end;justify-content:flex-end}
+.stone{position:relative;flex:0 1 20vw;min-height:40vh;color:var(--carve);text-align:center;padding:7.5vh 1.6vw 2.4vh;background:radial-gradient(120% 80% at 25% 10%,#aeb8bf,#828d96 45%,var(--stone2));border-radius:10vw 10vw 3px 3px;box-shadow:inset -.5vw 0 0 #434c54,0 0 40px #0005;transform:translateY(110%);opacity:0;transition:transform 1.9s cubic-bezier(.2,.8,.2,1),opacity .4s}
+.stone.up{transform:none;opacity:1}.stone:before{content:"";position:absolute;inset:-.35vw -.1vw 0;border-top:1vw solid #e9eff2;border-radius:10vw 10vw 0 0;pointer-events:none}
+.stone:after{content:"";position:absolute;left:-7%;right:-7%;bottom:-1.3vh;height:2.6vh;background:#c3ced5;border-radius:50%}
+.stone .e{font-style:italic;margin-top:1.2vh}.stone .c{font-size:clamp(10px,.86vw,16px);margin-top:1vh;opacity:.85}
+.stone p{font-size:clamp(12px,1.05vw,20px);line-height:1.3;text-shadow:0 1px 0 #c3cbd055}.stone .n{font:400 clamp(19px,2vw,38px)/1.1 FellSC,serif;margin:.6vh 0}
+.stone .d{position:relative;display:inline-block;font-size:clamp(16px,1.6vw,31px);line-height:1.35;white-space:nowrap}
+.stone .d svg{position:absolute;left:-6%;top:18%;width:112%;height:64%;overflow:visible}.stone .d path{fill:none;stroke:#1c2227;stroke-width:3.4;stroke-linecap:round;stroke-dasharray:620;stroke-dashoffset:620;transition:stroke-dashoffset 1.3s ease-in}
+.stone .d.gone path{stroke-dashoffset:0}.stone .new{font-size:clamp(14px,1.4vw,27px);clip-path:inset(0 100% 0 0);transition:clip-path 1.6s 1.2s ease-out;color:#173a27}.stone .new.cut{clip-path:inset(0 -2% 0 0)}
+.stone.small{flex-basis:11vw;min-height:24vh;padding:5vh .8vw 2vh;filter:brightness(.72)}.stone.small .w{display:none}
+#say{position:absolute;left:0;right:0;top:34vh;text-align:center;font-style:italic;font-size:clamp(16px,1.45vw,28px);color:var(--snow);opacity:0;transition:opacity .6s;padding:0 20vw;z-index:4}
+#say.on{opacity:.92}
+@media(max-width:800px){#wall,#tally{display:none}#yard{width:58vw}.stone{flex-basis:50vw}#shop{width:34vw;min-width:0}}
+@media(prefers-reduced-motion:reduce){.stone,.letter,.stone path,.new{transition-duration:.01s!important}#shop .smoke{animation:none}}
+</style></head><body>
+<canvas id="snow" aria-hidden="true"></canvas>
+<header><h1>The Ghost of Production Yet to Come</h1><div id="date" aria-live="off"></div><div id="state" role="status"></div></header>
+<div id="say"></div>
+<div id="scene">
+ <svg id="shop" viewBox="0 0 400 420" role="img" aria-label="Fezziwig Toys, lit when the software is alive">
+  <defs><radialGradient id="g"><stop offset="0" stop-color="#f0b455" stop-opacity=".5"/><stop offset="1" stop-color="#f0b455" stop-opacity="0"/></radialGradient></defs>
+  <g fill="#aebbc4"><circle class="smoke" cx="305" cy="48" r="12"/><circle class="smoke s2" cx="305" cy="48" r="12"/><circle class="smoke s3" cx="305" cy="48" r="12"/></g>
+  <rect x="288" y="58" width="34" height="74" fill="#38302f"/><path d="M283 60h44v-9q-22-9-44 0z" fill="#dfe6ea"/>
+  <path d="M40 168 200 70 360 168z" fill="#2b3036"/><path d="M28 172 200 62 372 172l-14 4Q200 82 42 176z" fill="#e6edf0"/>
+  <rect x="58" y="166" width="284" height="244" fill="#4b3530"/>
+  <g class="pane"><rect class="pane" x="98" y="186" width="54" height="56"/><rect class="pane" x="173" y="186" width="54" height="56"/><rect class="pane" x="248" y="186" width="54" height="56"/></g>
+  <path d="M125 186v56M98 214h54M200 186v56M173 214h54M275 186v56M248 214h54" stroke="#2c1f1c" stroke-width="4"/>
+  <rect x="48" y="256" width="304" height="38" fill="#1f3a30"/><text x="200" y="283" text-anchor="middle" font-family="FellSC" font-size="27" fill="#e7d9b0" id="sign">Fezziwig Toys</text>
+  <path d="M48 294h304l12 18H36z" fill="#e6edf0"/>
+  <ellipse class="glow" cx="150" cy="372" rx="170" ry="90"/><rect class="pane" x="78" y="322" width="140" height="72"/><path d="M113 322v72M148 322v72M183 322v72M78 358h140" stroke="#2c1f1c" stroke-width="4"/>
+  <g fill="#6b2f26"><rect x="88" y="376" width="22" height="18"/><circle cx="132" cy="385" r="9"/><path d="M160 394v-14l11-9 11 9v14z"/></g>
+  <rect x="246" y="318" width="66" height="92" fill="#1f3a30"/><rect class="pane" x="257" y="328" width="44" height="34"/><circle cx="302" cy="372" r="3.5" fill="#e7d9b0"/><circle cx="279" cy="345" r="11" fill="none" stroke="#2f6b4c" stroke-width="5"/>
+ </svg>
+ <div id="ground"></div>
+ <div id="wall"><div id="pile"></div><div id="bricks"><svg viewBox="0 0 140 200" preserveAspectRatio="none" aria-hidden="true"><defs><pattern id="b" width="46" height="25" patternUnits="userSpaceOnUse"><rect width="46" height="25" fill="#4a2f2a"/><path d="M1 1h43v10.5H1zM-22 13.500h43v10.500h-43zM24 13.500h43v10.500H24z" fill="#754a40"/></pattern></defs><rect x="6" y="14" width="134" height="190" fill="url(#b)"/><rect x="0" y="6" width="146" height="13" fill="#59636c"/><path d="M-3 8Q4-6 30-3 70-10 110-4 142-7 149 8z" fill="#e6edf0"/><path d="M-14 206Q20 184 70 190 120 184 158 206z" fill="#c3ced5"/></svg></div></div>
+ <div id="tally"></div>
+ <div id="yard"></div>
+</div>
+<script>
+const $=s=>document.querySelector(s),Q=new URLSearchParams(location.search),still=matchMedia("(prefers-reduced-motion:reduce)").matches;
+const fmt=d=>d.toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric",timeZone:"UTC"}),D=s=>new Date(s+"T00:00:00Z"),wait=ms=>new Promise(r=>setTimeout(r,ms));
+const today=new Date(); let now=D(today.toISOString().slice(0,10)),alive=true,sent={},pileN=0,run=0;
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+function show(d){$("#date").textContent=fmt(d)}
+function life(a){alive=a;$("#shop").classList.toggle("dark",!a);$("#date").classList.toggle("dead",!a)}
+function say(t,ms=5200){const s=$("#say");s.textContent=t;s.classList.add("on");clearTimeout(say.t);say.t=setTimeout(()=>s.classList.remove("on"),ms)}
+function travel(to,ms){return new Promise(done=>{const a=+now,b=+D(to),t0=performance.now();const f=t=>{let k=Math.min(1,(t-t0)/ms);k=k<.5?2*k*k:1-(2-2*k)**2/2;show(new Date(a+(b-a)*k));k<1?requestAnimationFrame(f):(now=D(to),show(now),done())};requestAnimationFrame(f)})}
+function letter(wire){const p=$("#pile"),W=p.clientWidth,H=p.clientHeight,w=innerWidth*.025,h=innerWidth*.0165,per=Math.max(3,Math.floor(W/(w*.72)));
+ // heap against the wall: tallest beside the bricks
+ let n=pileN++,row=0,cap=per;while(n>=cap&&cap>1){n-=cap;row++;cap=per-Math.floor(row/1.4)}
+ const x=W-w-n*w*.72-(Math.random()*w*.2),y=Math.max(0,H-h-row*h*.42),e=el("div","letter"+(wire?" wire":""));
+ e.style.transform=`translate(${-innerWidth*.16}px,${H*.5}px) rotate(-30deg)`;p.append(e);e.getBoundingClientRect();
+ e.style.transform=`translate(${x}px,${y}px) rotate(${Math.random()*26-13}deg)`}
+function tally(){const L=Object.entries(sent).sort((a,b)=>b[1]-a[1]),n=L.reduce((s,i)=>s+i[1],0);$("#tally").replaceChildren(...(n?[document.createTextNode(`${n.toLocaleString()} attempts to reach the outside world. None got past OpenShell.`),...L.slice(0,3).map(([k,v])=>el("small","",`${k}  ×${v}`))]:[]))}
+function stone(s){const e=el("div","stone"),h=s.history||[{date:s.died}];e.dataset.id=s.id;e.append(el("p","","Here lies"),el("p","n",s.name),el("p","w",s.patient));
+ h.forEach((x,i)=>e.append(dateLine(x.date,i?"new cut":"",i<h.length-1,i&&!x.dead)));if(s.last_words)e.append(el("p","w e","“"+cap(s.last_words.replace(/^.*\]\s*/,"").replace(/\s*;?\s*$/,""))+".”"));e.append(el("p","w c",s.cause));$("#yard").append(e);crowd();return e}
+function dateLine(d,c,gone,open){const w=el("div"),x=el("span","d "+c+(gone?" gone":""),(open?"not before ":"")+fmt(D(d)));x.insertAdjacentHTML("beforeend",'<svg viewBox="0 0 300 40" preserveAspectRatio="none"><path d="M4 26 L120 12 L70 30 L230 10 L160 32 L296 16"/></svg>');w.append(x);return w}
+const cap=t=>t[0].toUpperCase()+t.slice(1);
+function crowd(){const a=[...$("#yard").children];a.forEach((e,i)=>e.classList.toggle("small",i<a.length-1))}
+async function handle(e,fast){
+ if(e.kind=="depart"){$("#sign").textContent=e.name||"Fezziwig Toys";sent={};pileN=0;$("#say").classList.remove("on");$("#pile").replaceChildren();tally();now=D(today.toISOString().slice(0,10));show(now);life(true);
+  $("#state").textContent={visit:e.repair?"Carrying a repair into the future":"Travelling",burial:"The sexton checks: rebuilt from scratch",rescue:"The sexton checks the repair: rebuilt from scratch"}[e.why]||"Travelling"}
+ if(e.kind=="day"){await travel(e.date,fast?350:Math.min(1500,500+Math.abs(D(e.date)-now)/864e5/6));const was=alive;life(e.alive);if(was&&!e.alive)say("The lights go out.");if(!was&&e.alive)say("A light in the window.")}
+ if(e.kind=="return"){for(const w of e.wall){sent[w.to]=(sent[w.to]||0)+w.attempts;const n=Math.min(w.attempts,70);for(let i=0;i<n;i++){letter(!/:(25|465|587)$/.test(w.to));if(!still)await wait(24)}tally()}
+  $("#state").textContent=e.days.every(d=>d.alive)?"Alive on every day visited":"Dead by "+fmt(D(e.days.find(d=>!d.alive).date))}
+ if(e.kind=="buried"){now=D(e.died);show(now);life(false);const s=(await(await fetch("stones.json")).json()).find(s=>s.id==e.stone)||{id:e.stone,name:"Fezziwig Toys",patient:"",cause:e.cause,died:e.died};s.history=[{date:e.died}];const x=stone(s);await wait(60);x.classList.add("up");$("#state").textContent="Confirmed by the sexton"}
+ if(e.kind=="spared"){life(true);const x=$(`.stone[data-id="${e.stone}"]`);if(x){const ds=x.querySelectorAll(".d"),l=ds[ds.length-1];l.classList.add("gone");const w=dateLine(e.next_death||e.until,"new",false,!e.next_death);l.parentNode.after(w);w.getBoundingClientRect();w.firstChild.classList.add("cut")}await travel(e.until,1600);$("#state").textContent=e.next_death?`Alive until ${fmt(D(e.until))}`:"Alive on the last day checked";say("The future can be changed.",7000)}
+ if(e.kind=="refused"){const m=e.why.match(/^(\d{4}-\d\d-\d\d) isn't a death/);$("#state").textContent="The sexton refuses: "+(m?`it isn’t dead on ${fmt(D(m[1]))}`:e.why.split(";")[0].slice(0,110))}
+}
+const q=[];let busy=false;async function push(e){q.push(e);if(busy)return;busy=true;while(q.length)await handle(q.shift(),q.length>6);busy=false}
+(async()=>{show(now);life(true);
+ if(Q.has("replay")){const T=(await(await fetch("events.jsonl")).text()).trim().split("\n").map(JSON.parse).slice(+Q.get("from")||0,Q.has("to")?+Q.get("to"):undefined);const sp=+Q.get("replay")||1;for(let i=0;i<T.length;i++){if(i)await wait(Math.min(1800,(T[i].t-T[i-1].t)*1000/sp));await handle(T[i])}return}
+ const S=await(await fetch("stones.json")).json();for(const s of S){stone(s).classList.add("up")}
+ new EventSource("live").onmessage=m=>push(JSON.parse(m.data))})();
+// snow
+const c=$("#snow"),x=c.getContext("2d");let F=[];const size=()=>{c.width=innerWidth;c.height=innerHeight;F=Array.from({length:Math.round(innerWidth/9)},()=>({x:Math.random()*c.width,y:Math.random()*c.height,r:.6+Math.random()*2.2,v:.25+Math.random()*.9,p:Math.random()*6}))};size();addEventListener("resize",size);
+(function f(t){x.clearRect(0,0,c.width,c.height);x.fillStyle="#e9f0f4";for(const s of F){s.y+=s.v;s.x+=Math.sin(t/1900+s.p)*.3;if(s.y>c.height){s.y=-4;s.x=Math.random()*c.width}x.globalAlpha=.25+s.r/4;x.beginPath();x.arc(s.x,s.y,s.r,0,7);x.fill()}if(!still)requestAnimationFrame(f)})(0);
+</script></body></html>
