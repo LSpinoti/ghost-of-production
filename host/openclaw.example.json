@@ -1,0 +1,25 @@
+{
+  "agents": {
+    "entries": {
+      "ghost": {
+        "workspace": "~/ghost/workspace",
+        "model": "anthropic/claude-opus-5-6",
+        "models": { "anthropic/claude-opus-5-6": { "agentRuntime": { "id": "openclaw" } } },
+        "sandbox": { "mode": "all", "backend": "openshell", "scope": "agent", "workspaceAccess": "rw" },
+        "tools": {
+          "exec": { "host": "sandbox", "mode": "full" },
+          "sandbox": { "tools": { "allow": ["exec", "process", "read", "ls", "write", "edit", "apply_patch", "ghost_visit", "ghost_bury", "ghost_save"] } }
+        }
+      }
+    }
+  },
+  "plugins": {
+    "entries": {
+      "openshell": {
+        "enabled": true,
+        "config": { "from": "ghost/patient:2", "mode": "remote", "policy": "~/ghost/host/workshop.yaml", "autoProviders": false }
+      },
+      "ghost-of-production": { "enabled": true }
+    }
+  }
+}
