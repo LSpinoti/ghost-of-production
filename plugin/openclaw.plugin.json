@@ -1,0 +1,25 @@
+{
+  "id": "ghost-of-production",
+  "name": "The Ghost of Production Yet to Come",
+  "description": "Take a sealed copy of your software into the future and find the day it dies.",
+  "version": "0.1.0",
+  "configSchema": {
+    "type": "object",
+    "properties": {
+      "sexton": {
+        "type": "string",
+        "description": "Path to sexton.py"
+      }
+    }
+  },
+  "activation": {
+    "onStartup": true
+  },
+  "contracts": {
+    "tools": [
+      "ghost_visit",
+      "ghost_bury",
+      "ghost_save"
+    ]
+  }
+}
