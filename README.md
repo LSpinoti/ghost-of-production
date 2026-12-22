@@ -80,6 +80,10 @@ A patient is an image layer with the software in it and a `probe.py` that takes 
 - The health check for the shop doesn't check everything. In February 2106 a database that is already running keeps passing while giving new invoices a blank creation time. The Ghost noticed; the check didn't.
 - Ten `requests` tests already fail today inside the sealed sandbox, so they are left out. They are listed in [`patient/requests/offline.json`](patient/requests/offline.json).
 
+## About the commit history
+
+This was first committed as one piece. I then split it by component, and dated each commit from when its newest file was last changed. Each file appears in its final form, so early commits may not run on their own.
+
 ## Credits
 
 Written for the OpenClaw Challenge, Round 2, with Claude Code. Uses OpenClaw, NVIDIA OpenShell, libfaketime, MariaDB, [Invoice Ninja](https://github.com/invoiceninja/invoiceninja) (Elastic License 2.0, downloaded, not included), [requests](https://github.com/psf/requests) (Apache 2.0) and the IM Fell English and IBM Plex Mono fonts (SIL Open Font License). Fezziwig Toys and its customers are made up. This repo's own code is MIT.
