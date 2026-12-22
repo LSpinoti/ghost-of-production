@@ -1,0 +1,1 @@
+I started the second session here before noticing that the first was still working, so two Ghosts shared one workshop. The sexton still checked every claim, but these are not clean runs. They are kept for completeness.
