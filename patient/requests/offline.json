@@ -1,0 +1,7 @@
+["tests/test_lowlevel.py::test_conflicting_content_lengths",
+ "tests/test_requests.py::TestTimeout::test_connect_timeout",
+ "tests/test_requests.py::TestTimeout::test_read_timeout",
+ "tests/test_requests.py::TestTimeout::test_total_timeout_connect",
+ "tests/test_testserver.py::TestTestServer::test_basic_waiting_server",
+ "tests/test_testserver.py::TestTestServer::test_request_recovery_with_bigger_timeout",
+ "tests/test_testserver.py::TestTestServer::test_requests_after_timeout_are_not_received"]
