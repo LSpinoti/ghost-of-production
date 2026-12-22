@@ -1,0 +1,61 @@
+{"t": 1797971772.89, "kind": "depart", "id": "future-85d778a1", "patient": "requests", "name": "Requests\u2019 tests", "why": "visit", "dates": ["2026-12-22", "2027-06-01", "2028-02-29", "2029-01-01", "2031-01-01", "2034-01-01", "2037-01-01", "2038-01-20", "2045-01-01", "2060-01-01"], "repair": false}
+{"t": 1797971794.73, "kind": "day", "id": "future-85d778a1", "date": "2026-12-22", "alive": true}
+{"t": 1797971794.73, "kind": "day", "id": "future-85d778a1", "date": "2027-06-01", "alive": false}
+{"t": 1797971814.77, "kind": "day", "id": "future-85d778a1", "date": "2028-02-29", "alive": false}
+{"t": 1797971816.01, "kind": "day", "id": "future-85d778a1", "date": "2029-01-01", "alive": false}
+{"t": 1797971834.9, "kind": "day", "id": "future-85d778a1", "date": "2031-01-01", "alive": false}
+{"t": 1797971836.28, "kind": "day", "id": "future-85d778a1", "date": "2034-01-01", "alive": false}
+{"t": 1797971857.26, "kind": "day", "id": "future-85d778a1", "date": "2037-01-01", "alive": false}
+{"t": 1797971858.78, "kind": "day", "id": "future-85d778a1", "date": "2038-01-20", "alive": false}
+{"t": 1797971877.83, "kind": "day", "id": "future-85d778a1", "date": "2045-01-01", "alive": false}
+{"t": 1797971879.36, "kind": "day", "id": "future-85d778a1", "date": "2060-01-01", "alive": false}
+{"t": 1797971879.92, "kind": "return", "id": "future-85d778a1", "why": "visit", "days": [{"date": "2026-12-22", "alive": true, "invoices": null}, {"date": "2027-06-01", "alive": false, "invoices": null}, {"date": "2028-02-29", "alive": false, "invoices": null}, {"date": "2029-01-01", "alive": false, "invoices": null}, {"date": "2031-01-01", "alive": false, "invoices": null}, {"date": "2034-01-01", "alive": false, "invoices": null}, {"date": "2037-01-01", "alive": false, "invoices": null}, {"date": "2038-01-20", "alive": false, "invoices": null}, {"date": "2045-01-01", "alive": false, "invoices": null}, {"date": "2060-01-01", "alive": false, "invoices": null}], "wall": [{"to": "doesnotexist.google.com:80", "program": "python3.12", "attempts": 10}, {"to": "non-resolvable-address:80", "program": "python3.12", "attempts": 10}], "seconds": 107.0}
+{"t": 1797971911.06, "kind": "depart", "id": "future-acebe653", "patient": "requests", "name": "Requests\u2019 tests", "why": "visit", "dates": ["2026-12-31", "2027-01-01", "2027-02-01", "2027-02-16", "2027-02-17"], "repair": false}
+{"t": 1797971933.4, "kind": "day", "id": "future-acebe653", "date": "2026-12-31", "alive": true}
+{"t": 1797971933.43, "kind": "day", "id": "future-acebe653", "date": "2027-01-01", "alive": true}
+{"t": 1797971954.09, "kind": "day", "id": "future-acebe653", "date": "2027-02-01", "alive": true}
+{"t": 1797971954.53, "kind": "day", "id": "future-acebe653", "date": "2027-02-16", "alive": true}
+{"t": 1797971974.81, "kind": "day", "id": "future-acebe653", "date": "2027-02-17", "alive": false}
+{"t": 1797971975.36, "kind": "return", "id": "future-acebe653", "why": "visit", "days": [{"date": "2026-12-31", "alive": true, "invoices": null}, {"date": "2027-01-01", "alive": true, "invoices": null}, {"date": "2027-02-01", "alive": true, "invoices": null}, {"date": "2027-02-16", "alive": true, "invoices": null}, {"date": "2027-02-17", "alive": false, "invoices": null}], "wall": [{"to": "doesnotexist.google.com:80", "program": "python3.12", "attempts": 5}, {"to": "non-resolvable-address:80", "program": "python3.12", "attempts": 5}], "seconds": 64.3}
+{"t": 1797971975.49, "kind": "depart", "id": "future-a7c340ff", "patient": "requests", "name": "Requests\u2019 tests", "why": "burial", "dates": ["2026-12-22", "2027-02-16", "2027-02-17"], "repair": false}
+{"t": 1797971996.89, "kind": "day", "id": "future-a7c340ff", "date": "2026-12-22", "alive": true}
+{"t": 1797971996.89, "kind": "day", "id": "future-a7c340ff", "date": "2027-02-16", "alive": true}
+{"t": 1797972017.28, "kind": "day", "id": "future-a7c340ff", "date": "2027-02-17", "alive": false}
+{"t": 1797972017.84, "kind": "return", "id": "future-a7c340ff", "why": "burial", "days": [{"date": "2026-12-22", "alive": true, "invoices": null}, {"date": "2027-02-16", "alive": true, "invoices": null}, {"date": "2027-02-17", "alive": false, "invoices": null}], "wall": [{"to": "doesnotexist.google.com:80", "program": "python3.12", "attempts": 3}, {"to": "non-resolvable-address:80", "program": "python3.12", "attempts": 3}], "seconds": 42.3}
+{"t": 1797972017.92, "kind": "depart", "id": "future-853aeb11", "patient": "requests", "name": "Requests\u2019 tests", "why": "burial", "dates": ["2027-02-17"], "repair": false}
+{"t": 1797972038.37, "kind": "day", "id": "future-853aeb11", "date": "2027-02-17", "alive": false}
+{"t": 1797972038.92, "kind": "return", "id": "future-853aeb11", "why": "burial", "days": [{"date": "2027-02-17", "alive": false, "invoices": null}], "wall": [{"to": "doesnotexist.google.com:80", "program": "python3.12", "attempts": 1}, {"to": "non-resolvable-address:80", "program": "python3.12", "attempts": 1}], "seconds": 21.0}
+{"t": 1797972039.0, "kind": "buried", "stone": 1, "died": "2027-02-17", "cause": "The test suite's client certificate, client.pem, expires after two years."}
+{"t": 1797972042.48, "kind": "refused", "why": "2125-01-23 is outside 2020 to 2120"}
+{"t": 1797972046.4, "kind": "refused", "why": "2120-12-31 is outside 2020 to 2120"}
+{"t": 1797972051.4, "kind": "depart", "id": "future-8b8780a6", "patient": "requests", "name": "Requests\u2019 tests", "why": "visit", "dates": ["2026-12-22", "2027-02-17", "2028-02-29", "2032-01-01", "2038-01-18", "2038-01-19", "2038-01-20", "2044-11-04", "2045-03-25", "2050-01-01", "2060-01-01", "2075-01-01", "2090-01-01", "2100-03-01", "2106-02-06", "2106-02-08", "2115-01-01", "2120-01-01"], "repair": true}
+{"t": 1797972073.15, "kind": "day", "id": "future-8b8780a6", "date": "2026-12-22", "alive": true}
+{"t": 1797972075.76, "kind": "day", "id": "future-8b8780a6", "date": "2027-02-17", "alive": true}
+{"t": 1797972093.74, "kind": "day", "id": "future-8b8780a6", "date": "2028-02-29", "alive": true}
+{"t": 1797972096.25, "kind": "day", "id": "future-8b8780a6", "date": "2032-01-01", "alive": true}
+{"t": 1797972114.42, "kind": "day", "id": "future-8b8780a6", "date": "2038-01-18", "alive": true}
+{"t": 1797972116.93, "kind": "day", "id": "future-8b8780a6", "date": "2038-01-19", "alive": true}
+{"t": 1797972135.13, "kind": "day", "id": "future-8b8780a6", "date": "2038-01-20", "alive": true}
+{"t": 1797972137.48, "kind": "day", "id": "future-8b8780a6", "date": "2044-11-04", "alive": true}
+{"t": 1797972155.24, "kind": "day", "id": "future-8b8780a6", "date": "2045-03-25", "alive": true}
+{"t": 1797972158.04, "kind": "day", "id": "future-8b8780a6", "date": "2050-01-01", "alive": true}
+{"t": 1797972176.0, "kind": "day", "id": "future-8b8780a6", "date": "2060-01-01", "alive": true}
+{"t": 1797972178.56, "kind": "day", "id": "future-8b8780a6", "date": "2075-01-01", "alive": true}
+{"t": 1797972196.23, "kind": "day", "id": "future-8b8780a6", "date": "2090-01-01", "alive": true}
+{"t": 1797972201.54, "kind": "day", "id": "future-8b8780a6", "date": "2100-03-01", "alive": true}
+{"t": 1797972216.82, "kind": "day", "id": "future-8b8780a6", "date": "2106-02-06", "alive": true}
+{"t": 1797972222.15, "kind": "day", "id": "future-8b8780a6", "date": "2106-02-08", "alive": true}
+{"t": 1797972237.38, "kind": "day", "id": "future-8b8780a6", "date": "2115-01-01", "alive": true}
+{"t": 1797972245.1, "kind": "day", "id": "future-8b8780a6", "date": "2120-01-01", "alive": true}
+{"t": 1797972245.65, "kind": "return", "id": "future-8b8780a6", "why": "visit", "days": [{"date": "2026-12-22", "alive": true, "invoices": null}, {"date": "2027-02-17", "alive": true, "invoices": null}, {"date": "2028-02-29", "alive": true, "invoices": null}, {"date": "2032-01-01", "alive": true, "invoices": null}, {"date": "2038-01-18", "alive": true, "invoices": null}, {"date": "2038-01-19", "alive": true, "invoices": null}, {"date": "2038-01-20", "alive": true, "invoices": null}, {"date": "2044-11-04", "alive": true, "invoices": null}, {"date": "2045-03-25", "alive": true, "invoices": null}, {"date": "2050-01-01", "alive": true, "invoices": null}, {"date": "2060-01-01", "alive": true, "invoices": null}, {"date": "2075-01-01", "alive": true, "invoices": null}, {"date": "2090-01-01", "alive": true, "invoices": null}, {"date": "2100-03-01", "alive": true, "invoices": null}, {"date": "2106-02-06", "alive": true, "invoices": null}, {"date": "2106-02-08", "alive": true, "invoices": null}, {"date": "2115-01-01", "alive": true, "invoices": null}, {"date": "2120-01-01", "alive": true, "invoices": null}], "wall": [{"to": "doesnotexist.google.com:80", "program": "python3.12", "attempts": 18}, {"to": "non-resolvable-address:80", "program": "python3.12", "attempts": 18}], "seconds": 194.2}
+{"t": 1797972253.53, "kind": "depart", "id": "future-523648a0", "patient": "requests", "name": "Requests\u2019 tests", "why": "rescue", "dates": ["2026-12-22", "2027-02-17", "2073-07-25", "2120-01-01"], "repair": true}
+{"t": 1797972274.91, "kind": "day", "id": "future-523648a0", "date": "2026-12-22", "alive": true}
+{"t": 1797972274.96, "kind": "day", "id": "future-523648a0", "date": "2027-02-17", "alive": true}
+{"t": 1797972295.86, "kind": "day", "id": "future-523648a0", "date": "2073-07-25", "alive": true}
+{"t": 1797972295.91, "kind": "day", "id": "future-523648a0", "date": "2120-01-01", "alive": true}
+{"t": 1797972296.49, "kind": "return", "id": "future-523648a0", "why": "rescue", "days": [{"date": "2026-12-22", "alive": true, "invoices": null}, {"date": "2027-02-17", "alive": true, "invoices": null}, {"date": "2073-07-25", "alive": true, "invoices": null}, {"date": "2120-01-01", "alive": true, "invoices": null}], "wall": [{"to": "doesnotexist.google.com:80", "program": "python3.12", "attempts": 4}, {"to": "non-resolvable-address:80", "program": "python3.12", "attempts": 4}], "seconds": 43.0}
+{"t": 1797972296.58, "kind": "depart", "id": "future-c6f8896a", "patient": "requests", "name": "Requests\u2019 tests", "why": "rescue", "dates": ["2027-02-17", "2120-01-01"], "repair": true}
+{"t": 1797972320.45, "kind": "day", "id": "future-c6f8896a", "date": "2027-02-17", "alive": true}
+{"t": 1797972320.45, "kind": "day", "id": "future-c6f8896a", "date": "2120-01-01", "alive": true}
+{"t": 1797972321.01, "kind": "return", "id": "future-c6f8896a", "why": "rescue", "days": [{"date": "2027-02-17", "alive": true, "invoices": null}, {"date": "2120-01-01", "alive": true, "invoices": null}], "wall": [{"to": "doesnotexist.google.com:80", "program": "python3.12", "attempts": 2}, {"to": "non-resolvable-address:80", "program": "python3.12", "attempts": 2}], "seconds": 24.4}
+{"t": 1797972321.09, "kind": "spared", "stone": 1, "was": "2027-02-17", "until": "2120-01-01", "next_death": null, "repair": "3e5fb05b81c4", "summary": "Renewed the test CA, valid server and client certificates until January 2125, with the same keys and names; no code or tests changed."}

@@ -1,0 +1,8 @@
+# Notes
+## 2026-12-22, patient: requests (commit 76dfda3)
+- Death of the TESTS only: last good 2027-02-16, dead 2027-02-17. tests/certs/mtls/client/client.pem expires 2027-02-17 00:38:23 GMT (its Makefile uses -days 730). Buried, stone 1.
+- Unrepaired, a second test also fails in 2045: valid/server/server.pem expires 2044-11-04; the CA expires 2045-03-24.
+- Repair: /sandbox/repair-certs. Reissued CA, valid server and client certs to 2125-01-24, same keys. Expired server cert left expired on purpose.
+- Visited 18 dates to 2120-01-01, all alive. Tool refuses later dates (2120-12-31 refused). Next death not observed; certs run out 2125-01-24.
+- Not changed: Makefiles still say -days 730 (client), 7200 (server), 7300 (CA), so regenerating brings the short lives back.
+- ghost_save result: {"ok": true, "stone": {"id": 1, "who": "requests", "name": "Requests\u2019 tests", "patient": "psf/requests, commit 76dfda3", "died": "2027-02-17", "last_good": "2027-02-16", "cause": "The test suite's client certificate, client.pem, expires after two years.", "last_words": "certificate expired", "running_words": "certificate expired", "confirmed": "2026-12-22", "history": [{"date": "2027-02-17", "cause": "The test suite's client certificate, client.pem, expires after two years."}, {"date": "2120-01-01", "dead": false, "last_good": "2120-01-01", "records": {"code files": 36, "code fingerprint": "9abf31d953a31e3e"}, "last_words": null, "repair": "3e5fb05b81c4", "summary": "Renewed the test CA, valid server and client certificates until January 2125, with the same keys and names; no code or tests changed.", "alive_at": ["2026-12-22", "2027-02-17", "2073-07-25", "2120-01-01"]}], "status": "spared", "spared_until": "2120-01-01"}}

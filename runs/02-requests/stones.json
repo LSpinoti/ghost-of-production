@@ -1,0 +1,40 @@
+[
+ {
+  "id": 1,
+  "who": "requests",
+  "name": "Requests\u2019 tests",
+  "patient": "psf/requests, commit 76dfda3",
+  "died": "2027-02-17",
+  "last_good": "2027-02-16",
+  "cause": "The test suite's client certificate, client.pem, expires after two years.",
+  "last_words": "certificate expired",
+  "running_words": "certificate expired",
+  "confirmed": "2026-12-22",
+  "history": [
+   {
+    "date": "2027-02-17",
+    "cause": "The test suite's client certificate, client.pem, expires after two years."
+   },
+   {
+    "date": "2120-01-01",
+    "dead": false,
+    "last_good": "2120-01-01",
+    "records": {
+     "code files": 36,
+     "code fingerprint": "9abf31d953a31e3e"
+    },
+    "last_words": null,
+    "repair": "3e5fb05b81c4",
+    "summary": "Renewed the test CA, valid server and client certificates until January 2125, with the same keys and names; no code or tests changed.",
+    "alive_at": [
+     "2026-12-22",
+     "2027-02-17",
+     "2073-07-25",
+     "2120-01-01"
+    ]
+   }
+  ],
+  "status": "spared",
+  "spared_until": "2120-01-01"
+ }
+]
