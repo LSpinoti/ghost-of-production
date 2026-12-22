@@ -1,0 +1,32 @@
+[
+ {
+  "id": 1,
+  "name": "Fezziwig Toys",
+  "patient": "Invoice Ninja v5.14.1",
+  "died": "2038-01-19",
+  "last_good": "2038-01-18",
+  "cause": "MariaDB 10.11 stores time in 32 bits and crashes in 2038",
+  "last_words": "2038-01-19  8:00:00 0 [ERROR] This server doesn't support dates later than 2038",
+  "running_words": "380119  8:00:00 [ERROR] mariadbd got signal 11 ;",
+  "confirmed": "2026-12-22",
+  "history": [
+   {
+    "date": "2038-01-19",
+    "cause": "MariaDB 10.11 stores time in 32 bits and crashes in 2038"
+   },
+   {
+    "date": "2106-02-06",
+    "repair": "828e86cf336a",
+    "summary": "Upgraded MariaDB 10.11 to 11.8 LTS in place, which extends its timestamps to 2106. Data verified unchanged; old copy kept.",
+    "alive_at": [
+     "2026-12-22",
+     "2038-01-19",
+     "2072-01-28",
+     "2106-02-06"
+    ]
+   }
+  ],
+  "status": "spared",
+  "spared_until": "2106-02-06"
+ }
+]

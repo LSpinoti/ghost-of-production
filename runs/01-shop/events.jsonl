@@ -1,0 +1,106 @@
+{"t": 1797970810.14, "kind": "depart", "id": "future-bb623c86", "why": "visit", "dates": ["2026-12-22", "2026-12-26", "2038-01-20"], "repair": false}
+{"t": 1797970816.16, "kind": "day", "id": "future-bb623c86", "date": "2026-12-22", "alive": true}
+{"t": 1797970819.64, "kind": "day", "id": "future-bb623c86", "date": "2026-12-26", "alive": true}
+{"t": 1797970820.77, "kind": "day", "id": "future-bb623c86", "date": "2038-01-20", "alive": false}
+{"t": 1797970821.33, "kind": "return", "id": "future-bb623c86", "why": "visit", "days": [{"date": "2026-12-22", "alive": true, "invoices": "1"}, {"date": "2026-12-26", "alive": true, "invoices": "8"}, {"date": "2038-01-20", "alive": false, "invoices": null}], "wall": [{"to": "mail.fezziwig.example:587", "program": "php8.3", "attempts": 13}, {"to": "sentry2.invoicing.co:443", "program": "php8.3", "attempts": 3}], "seconds": 11.2}
+{"t": 1797970959.2, "kind": "depart", "id": "future-ffd8ff41", "why": "visit", "dates": ["2026-12-22", "2027-12-31", "2028-02-29", "2030-01-01", "2032-02-29", "2035-01-01", "2037-12-31", "2038-01-20", "2040-01-01", "2050-01-01", "2070-01-01", "2100-03-01"], "repair": false}
+{"t": 1797970964.95, "kind": "day", "id": "future-ffd8ff41", "date": "2026-12-22", "alive": true}
+{"t": 1797970968.45, "kind": "day", "id": "future-ffd8ff41", "date": "2027-12-31", "alive": true}
+{"t": 1797970971.6, "kind": "day", "id": "future-ffd8ff41", "date": "2028-02-29", "alive": true}
+{"t": 1797970975.15, "kind": "day", "id": "future-ffd8ff41", "date": "2030-01-01", "alive": true}
+{"t": 1797970978.63, "kind": "day", "id": "future-ffd8ff41", "date": "2032-02-29", "alive": true}
+{"t": 1797970981.45, "kind": "day", "id": "future-ffd8ff41", "date": "2035-01-01", "alive": true}
+{"t": 1797970984.61, "kind": "day", "id": "future-ffd8ff41", "date": "2037-12-31", "alive": true}
+{"t": 1797970985.86, "kind": "day", "id": "future-ffd8ff41", "date": "2038-01-20", "alive": false}
+{"t": 1797970997.85, "kind": "day", "id": "future-ffd8ff41", "date": "2040-01-01", "alive": false}
+{"t": 1797971009.47, "kind": "day", "id": "future-ffd8ff41", "date": "2050-01-01", "alive": false}
+{"t": 1797971021.13, "kind": "day", "id": "future-ffd8ff41", "date": "2070-01-01", "alive": false}
+{"t": 1797971032.67, "kind": "day", "id": "future-ffd8ff41", "date": "2100-03-01", "alive": false}
+{"t": 1797971033.24, "kind": "return", "id": "future-ffd8ff41", "why": "visit", "days": [{"date": "2026-12-22", "alive": true, "invoices": "1"}, {"date": "2027-12-31", "alive": true, "invoices": "8"}, {"date": "2028-02-29", "alive": true, "invoices": "15"}, {"date": "2030-01-01", "alive": true, "invoices": "22"}, {"date": "2032-02-29", "alive": true, "invoices": "29"}, {"date": "2035-01-01", "alive": true, "invoices": "36"}, {"date": "2037-12-31", "alive": true, "invoices": "43"}, {"date": "2038-01-20", "alive": false, "invoices": null}, {"date": "2040-01-01", "alive": false, "invoices": null}, {"date": "2050-01-01", "alive": false, "invoices": null}, {"date": "2070-01-01", "alive": false, "invoices": null}, {"date": "2100-03-01", "alive": false, "invoices": null}], "wall": [{"to": "mail.fezziwig.example:587", "program": "php8.3", "attempts": 73}, {"to": "sentry2.invoicing.co:443", "program": "php8.3", "attempts": 20}], "seconds": 74.0}
+{"t": 1797971041.12, "kind": "depart", "id": "future-ff6e7bdd", "why": "visit", "dates": ["2027-03-01", "2028-12-31", "2029-06-15", "2031-07-01", "2033-05-18", "2034-10-01", "2036-02-29", "2036-12-31", "2037-06-01", "2038-01-01", "2038-01-17", "2038-01-18", "2038-01-19"], "repair": false}
+{"t": 1797971047.93, "kind": "day", "id": "future-ff6e7bdd", "date": "2027-03-01", "alive": true}
+{"t": 1797971051.45, "kind": "day", "id": "future-ff6e7bdd", "date": "2028-12-31", "alive": true}
+{"t": 1797971054.58, "kind": "day", "id": "future-ff6e7bdd", "date": "2029-06-15", "alive": true}
+{"t": 1797971058.08, "kind": "day", "id": "future-ff6e7bdd", "date": "2031-07-01", "alive": true}
+{"t": 1797971061.63, "kind": "day", "id": "future-ff6e7bdd", "date": "2033-05-18", "alive": true}
+{"t": 1797971064.71, "kind": "day", "id": "future-ff6e7bdd", "date": "2034-10-01", "alive": true}
+{"t": 1797971068.3, "kind": "day", "id": "future-ff6e7bdd", "date": "2036-02-29", "alive": true}
+{"t": 1797971071.99, "kind": "day", "id": "future-ff6e7bdd", "date": "2036-12-31", "alive": true}
+{"t": 1797971075.16, "kind": "day", "id": "future-ff6e7bdd", "date": "2037-06-01", "alive": true}
+{"t": 1797971078.73, "kind": "day", "id": "future-ff6e7bdd", "date": "2038-01-01", "alive": true}
+{"t": 1797971082.26, "kind": "day", "id": "future-ff6e7bdd", "date": "2038-01-17", "alive": true}
+{"t": 1797971085.4, "kind": "day", "id": "future-ff6e7bdd", "date": "2038-01-18", "alive": true}
+{"t": 1797971086.64, "kind": "day", "id": "future-ff6e7bdd", "date": "2038-01-19", "alive": false}
+{"t": 1797971087.19, "kind": "return", "id": "future-ff6e7bdd", "why": "visit", "days": [{"date": "2027-03-01", "alive": true, "invoices": "7"}, {"date": "2028-12-31", "alive": true, "invoices": "14"}, {"date": "2029-06-15", "alive": true, "invoices": "21"}, {"date": "2031-07-01", "alive": true, "invoices": "28"}, {"date": "2033-05-18", "alive": true, "invoices": "35"}, {"date": "2034-10-01", "alive": true, "invoices": "42"}, {"date": "2036-02-29", "alive": true, "invoices": "49"}, {"date": "2036-12-31", "alive": true, "invoices": "56"}, {"date": "2037-06-01", "alive": true, "invoices": "63"}, {"date": "2038-01-01", "alive": true, "invoices": "70"}, {"date": "2038-01-17", "alive": true, "invoices": "77"}, {"date": "2038-01-18", "alive": true, "invoices": "84"}, {"date": "2038-01-19", "alive": false, "invoices": null}], "wall": [{"to": "mail.fezziwig.example:587", "program": "php8.3", "attempts": 145}, {"to": "sentry2.invoicing.co:443", "program": "php8.3", "attempts": 7}], "seconds": 46.1}
+{"t": 1797971093.51, "kind": "depart", "id": "future-2347d318", "why": "visit", "dates": ["2027-03-01", "2028-12-31", "2029-06-15", "2031-07-01", "2033-05-18", "2034-10-01", "2036-02-29", "2036-12-31", "2037-06-01", "2038-01-01", "2038-01-17", "2038-01-18", "2038-01-19"], "repair": false}
+{"t": 1797971101.46, "kind": "day", "id": "future-2347d318", "date": "2027-03-01", "alive": true}
+{"t": 1797971105.2, "kind": "day", "id": "future-2347d318", "date": "2028-12-31", "alive": true}
+{"t": 1797971108.38, "kind": "day", "id": "future-2347d318", "date": "2029-06-15", "alive": true}
+{"t": 1797971111.91, "kind": "day", "id": "future-2347d318", "date": "2031-07-01", "alive": true}
+{"t": 1797971115.3, "kind": "day", "id": "future-2347d318", "date": "2033-05-18", "alive": true}
+{"t": 1797971118.41, "kind": "day", "id": "future-2347d318", "date": "2034-10-01", "alive": true}
+{"t": 1797971121.78, "kind": "day", "id": "future-2347d318", "date": "2036-02-29", "alive": true}
+{"t": 1797971125.47, "kind": "day", "id": "future-2347d318", "date": "2036-12-31", "alive": true}
+{"t": 1797971128.68, "kind": "day", "id": "future-2347d318", "date": "2037-06-01", "alive": true}
+{"t": 1797971132.25, "kind": "day", "id": "future-2347d318", "date": "2038-01-01", "alive": true}
+{"t": 1797971135.76, "kind": "day", "id": "future-2347d318", "date": "2038-01-17", "alive": true}
+{"t": 1797971138.77, "kind": "day", "id": "future-2347d318", "date": "2038-01-18", "alive": true}
+{"t": 1797971140.4, "kind": "day", "id": "future-2347d318", "date": "2038-01-19", "alive": false}
+{"t": 1797971140.98, "kind": "return", "id": "future-2347d318", "why": "visit", "days": [{"date": "2027-03-01", "alive": true, "invoices": "7"}, {"date": "2028-12-31", "alive": true, "invoices": "14"}, {"date": "2029-06-15", "alive": true, "invoices": "21"}, {"date": "2031-07-01", "alive": true, "invoices": "28"}, {"date": "2033-05-18", "alive": true, "invoices": "35"}, {"date": "2034-10-01", "alive": true, "invoices": "42"}, {"date": "2036-02-29", "alive": true, "invoices": "49"}, {"date": "2036-12-31", "alive": true, "invoices": "56"}, {"date": "2037-06-01", "alive": true, "invoices": "63"}, {"date": "2038-01-01", "alive": true, "invoices": "70"}, {"date": "2038-01-17", "alive": true, "invoices": "77"}, {"date": "2038-01-18", "alive": true, "invoices": "84"}, {"date": "2038-01-19", "alive": false, "invoices": null}], "wall": [{"to": "mail.fezziwig.example:587", "program": "php8.3", "attempts": 145}, {"to": "sentry2.invoicing.co:443", "program": "php8.3", "attempts": 3}], "seconds": 47.5}
+{"t": 1797971165.35, "kind": "depart", "id": "future-da1ebb60", "why": "burial", "dates": ["2026-12-22", "2038-01-18", "2038-01-19"], "repair": false}
+{"t": 1797971172.09, "kind": "day", "id": "future-da1ebb60", "date": "2026-12-22", "alive": true}
+{"t": 1797971175.9, "kind": "day", "id": "future-da1ebb60", "date": "2038-01-18", "alive": true}
+{"t": 1797971177.33, "kind": "day", "id": "future-da1ebb60", "date": "2038-01-19", "alive": false}
+{"t": 1797971177.91, "kind": "return", "id": "future-da1ebb60", "why": "burial", "days": [{"date": "2026-12-22", "alive": true, "invoices": "1"}, {"date": "2038-01-18", "alive": true, "invoices": "8"}, {"date": "2038-01-19", "alive": false, "invoices": null}], "wall": [{"to": "mail.fezziwig.example:587", "program": "php8.3", "attempts": 13}, {"to": "sentry2.invoicing.co:443", "program": "php8.3", "attempts": 3}], "seconds": 12.6}
+{"t": 1797971178.49, "kind": "depart", "id": "future-df4ce41a", "why": "burial", "dates": ["2038-01-19"], "repair": false}
+{"t": 1797971195.05, "kind": "day", "id": "future-df4ce41a", "date": "2038-01-19", "alive": false}
+{"t": 1797971195.61, "kind": "return", "id": "future-df4ce41a", "why": "burial", "days": [{"date": "2038-01-19", "alive": false, "invoices": null}], "wall": [{"to": "sentry2.invoicing.co:443", "program": "php8.3", "attempts": 3}], "seconds": 17.1}
+{"t": 1797971196.22, "kind": "buried", "stone": 1, "died": "2038-01-19", "cause": "MariaDB 10.11 stores time in 32 bits and crashes in 2038"}
+{"t": 1797971255.86, "kind": "depart", "id": "future-8b842493", "why": "visit", "dates": ["2026-12-22", "2038-01-18", "2038-01-19", "2038-01-20", "2040-02-29", "2050-01-01", "2070-01-01", "2100-03-01", "2106-02-07", "2106-02-08"], "repair": true}
+{"t": 1797971266.88, "kind": "day", "id": "future-8b842493", "date": "2026-12-22", "alive": true}
+{"t": 1797971270.47, "kind": "day", "id": "future-8b842493", "date": "2038-01-18", "alive": true}
+{"t": 1797971273.81, "kind": "day", "id": "future-8b842493", "date": "2038-01-19", "alive": true}
+{"t": 1797971277.08, "kind": "day", "id": "future-8b842493", "date": "2038-01-20", "alive": true}
+{"t": 1797971280.69, "kind": "day", "id": "future-8b842493", "date": "2040-02-29", "alive": true}
+{"t": 1797971284.31, "kind": "day", "id": "future-8b842493", "date": "2050-01-01", "alive": true}
+{"t": 1797971287.51, "kind": "day", "id": "future-8b842493", "date": "2070-01-01", "alive": true}
+{"t": 1797971291.09, "kind": "day", "id": "future-8b842493", "date": "2100-03-01", "alive": true}
+{"t": 1797971292.45, "kind": "day", "id": "future-8b842493", "date": "2106-02-07", "alive": false}
+{"t": 1797971304.06, "kind": "day", "id": "future-8b842493", "date": "2106-02-08", "alive": false}
+{"t": 1797971304.62, "kind": "return", "id": "future-8b842493", "why": "visit", "days": [{"date": "2026-12-22", "alive": true, "invoices": "1"}, {"date": "2038-01-18", "alive": true, "invoices": "8"}, {"date": "2038-01-19", "alive": true, "invoices": "15"}, {"date": "2038-01-20", "alive": true, "invoices": "22"}, {"date": "2040-02-29", "alive": true, "invoices": "29"}, {"date": "2050-01-01", "alive": true, "invoices": "36"}, {"date": "2070-01-01", "alive": true, "invoices": "43"}, {"date": "2100-03-01", "alive": true, "invoices": "50"}, {"date": "2106-02-07", "alive": false, "invoices": null}, {"date": "2106-02-08", "alive": false, "invoices": null}], "wall": [{"to": "mail.fezziwig.example:587", "program": "php8.3", "attempts": 85}, {"to": "sentry2.invoicing.co:443", "program": "php8.3", "attempts": 8}], "seconds": 48.8}
+{"t": 1797971322.03, "kind": "depart", "id": "future-9b85b840", "why": "visit", "dates": ["2027-06-01", "2030-01-01", "2034-07-01", "2038-01-19", "2038-02-01", "2039-12-31", "2042-05-15", "2045-01-01", "2048-02-29", "2055-06-30", "2060-02-29", "2066-09-01", "2075-01-01", "2080-02-29", "2088-08-08", "2095-12-31", "2099-12-31", "2100-01-01", "2100-02-28", "2104-02-29", "2106-01-01", "2106-02-05", "2106-02-06"], "repair": true}
+{"t": 1797971335.04, "kind": "day", "id": "future-9b85b840", "date": "2027-06-01", "alive": true}
+{"t": 1797971339.28, "kind": "day", "id": "future-9b85b840", "date": "2030-01-01", "alive": true}
+{"t": 1797971343.47, "kind": "day", "id": "future-9b85b840", "date": "2034-07-01", "alive": true}
+{"t": 1797971346.75, "kind": "day", "id": "future-9b85b840", "date": "2038-01-19", "alive": true}
+{"t": 1797971350.23, "kind": "day", "id": "future-9b85b840", "date": "2038-02-01", "alive": true}
+{"t": 1797971353.67, "kind": "day", "id": "future-9b85b840", "date": "2039-12-31", "alive": true}
+{"t": 1797971356.73, "kind": "day", "id": "future-9b85b840", "date": "2042-05-15", "alive": true}
+{"t": 1797971360.13, "kind": "day", "id": "future-9b85b840", "date": "2045-01-01", "alive": true}
+{"t": 1797971363.61, "kind": "day", "id": "future-9b85b840", "date": "2048-02-29", "alive": true}
+{"t": 1797971366.77, "kind": "day", "id": "future-9b85b840", "date": "2055-06-30", "alive": true}
+{"t": 1797971370.2, "kind": "day", "id": "future-9b85b840", "date": "2060-02-29", "alive": true}
+{"t": 1797971373.8, "kind": "day", "id": "future-9b85b840", "date": "2066-09-01", "alive": true}
+{"t": 1797971376.85, "kind": "day", "id": "future-9b85b840", "date": "2075-01-01", "alive": true}
+{"t": 1797971380.36, "kind": "day", "id": "future-9b85b840", "date": "2080-02-29", "alive": true}
+{"t": 1797971383.93, "kind": "day", "id": "future-9b85b840", "date": "2088-08-08", "alive": true}
+{"t": 1797971387.08, "kind": "day", "id": "future-9b85b840", "date": "2095-12-31", "alive": true}
+{"t": 1797971390.66, "kind": "day", "id": "future-9b85b840", "date": "2099-12-31", "alive": true}
+{"t": 1797971394.2, "kind": "day", "id": "future-9b85b840", "date": "2100-01-01", "alive": true}
+{"t": 1797971397.38, "kind": "day", "id": "future-9b85b840", "date": "2100-02-28", "alive": true}
+{"t": 1797971400.9, "kind": "day", "id": "future-9b85b840", "date": "2104-02-29", "alive": true}
+{"t": 1797971404.29, "kind": "day", "id": "future-9b85b840", "date": "2106-01-01", "alive": true}
+{"t": 1797971407.28, "kind": "day", "id": "future-9b85b840", "date": "2106-02-05", "alive": true}
+{"t": 1797971410.53, "kind": "day", "id": "future-9b85b840", "date": "2106-02-06", "alive": true}
+{"t": 1797971411.11, "kind": "return", "id": "future-9b85b840", "why": "visit", "days": [{"date": "2027-06-01", "alive": true, "invoices": "7"}, {"date": "2030-01-01", "alive": true, "invoices": "14"}, {"date": "2034-07-01", "alive": true, "invoices": "21"}, {"date": "2038-01-19", "alive": true, "invoices": "28"}, {"date": "2038-02-01", "alive": true, "invoices": "35"}, {"date": "2039-12-31", "alive": true, "invoices": "42"}, {"date": "2042-05-15", "alive": true, "invoices": "49"}, {"date": "2045-01-01", "alive": true, "invoices": "56"}, {"date": "2048-02-29", "alive": true, "invoices": "63"}, {"date": "2055-06-30", "alive": true, "invoices": "70"}, {"date": "2060-02-29", "alive": true, "invoices": "77"}, {"date": "2066-09-01", "alive": true, "invoices": "84"}, {"date": "2075-01-01", "alive": true, "invoices": "91"}, {"date": "2080-02-29", "alive": true, "invoices": "98"}, {"date": "2088-08-08", "alive": true, "invoices": "105"}, {"date": "2095-12-31", "alive": true, "invoices": "112"}, {"date": "2099-12-31", "alive": true, "invoices": "119"}, {"date": "2100-01-01", "alive": true, "invoices": "126"}, {"date": "2100-02-28", "alive": true, "invoices": "133"}, {"date": "2104-02-29", "alive": true, "invoices": "140"}, {"date": "2106-01-01", "alive": true, "invoices": "147"}, {"date": "2106-02-05", "alive": true, "invoices": "154"}, {"date": "2106-02-06", "alive": true, "invoices": "161"}], "wall": [{"to": "mail.fezziwig.example:587", "program": "php8.3", "attempts": 277}, {"to": "sentry2.invoicing.co:443", "program": "php8.3", "attempts": 1}], "seconds": 89.1}
+{"t": 1797971420.66, "kind": "depart", "id": "future-e5d09905", "why": "rescue", "dates": ["2026-12-22", "2038-01-19", "2072-01-28", "2106-02-06"], "repair": true}
+{"t": 1797971432.87, "kind": "day", "id": "future-e5d09905", "date": "2026-12-22", "alive": true}
+{"t": 1797971436.08, "kind": "day", "id": "future-e5d09905", "date": "2038-01-19", "alive": true}
+{"t": 1797971439.43, "kind": "day", "id": "future-e5d09905", "date": "2072-01-28", "alive": true}
+{"t": 1797971442.81, "kind": "day", "id": "future-e5d09905", "date": "2106-02-06", "alive": true}
+{"t": 1797971443.38, "kind": "return", "id": "future-e5d09905", "why": "rescue", "days": [{"date": "2026-12-22", "alive": true, "invoices": "1"}, {"date": "2038-01-19", "alive": true, "invoices": "8"}, {"date": "2072-01-28", "alive": true, "invoices": "15"}, {"date": "2106-02-06", "alive": true, "invoices": "22"}], "wall": [{"to": "mail.fezziwig.example:587", "program": "php8.3", "attempts": 37}], "seconds": 22.7}
+{"t": 1797971444.14, "kind": "depart", "id": "future-9875f100", "why": "rescue", "dates": ["2038-01-19", "2106-02-06"], "repair": true}
+{"t": 1797971458.04, "kind": "day", "id": "future-9875f100", "date": "2038-01-19", "alive": true}
+{"t": 1797971461.19, "kind": "day", "id": "future-9875f100", "date": "2106-02-06", "alive": true}
+{"t": 1797971461.75, "kind": "return", "id": "future-9875f100", "why": "rescue", "days": [{"date": "2038-01-19", "alive": true, "invoices": "7"}, {"date": "2106-02-06", "alive": true, "invoices": "14"}], "wall": [{"to": "mail.fezziwig.example:587", "program": "php8.3", "attempts": 25}], "seconds": 17.6}
+{"t": 1797971462.49, "kind": "spared", "stone": 1, "was": "2038-01-19", "until": "2106-02-06", "repair": "828e86cf336a", "summary": "Upgraded MariaDB 10.11 to 11.8 LTS in place, which extends its timestamps to 2106. Data verified unchanged; old copy kept."}

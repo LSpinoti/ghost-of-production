@@ -1,0 +1,11 @@
+# 2026-12-22, Invoice Ninja v5.14.1 (Fezziwig Toys)
+- Wide sweep: alive on every date sampled 2026-12-22 to 2038-01-18; dead 2038-01-19 and every later date sampled to 2100.
+- Cause: MariaDB 10.11.14 (32-bit timestamps). Running server gets signal 11; restart refuses: 'doesn't support dates later than 2038'. Buried, confirmed by the sexton.
+- mariadb.org hosts redirect to hasky/mirror.mariadb.org, not reachable. ports.ubuntu.com works (https only).
+- Repair plan: MariaDB 11.8 LTS from Ubuntu 26.04 (resolute), libs bundled, in-place mariadb-upgrade. In repair-mariadb118/.
+- probe stops the db with pkill -x mariadbd, so the process name must stay mariadbd.
+- Repair tested: alive on every date sampled through 2106-02-06; dead 2106-02-07 (MariaDB 11.8 unsigned 32-bit limit, signal 11).
+- Dump checksum of ninja identical before/after upgrade; 81 tables. Old data kept in /sandbox/db-before-upgrade.
+- db.sh sets innodb-snapshot-isolation=OFF to keep 10.11 behaviour. Libraries bundled only because the image is 24.04; on a real host upgrade MariaDB normally.
+- Blocked mail: recurring invoices to the 6 clients. Blocked telemetry: sentry2.invoicing.co (default DSN in config/ninja.php).
+- ghost_save submitted for 2106-02-06; result: NOT accepted, see session
