@@ -3,3 +3,4 @@ __pycache__/
 *.tgz
 patient/in.tar.gz
 patient/requests/patient-probe.py
+demo/wallpaper.html
