@@ -98,6 +98,7 @@ async function handle(e,fast){
  if(e.kind=="refused"){const m=e.why.match(/^(\d{4}-\d\d-\d\d) isn't a death/);$("#state").textContent="The sexton refuses: "+(m?`it isn’t dead on ${fmt(D(m[1]))}`:e.why.split(";")[0].slice(0,110))}
 }
 const q=[];let busy=false;async function push(e){q.push(e);if(busy)return;busy=true;while(q.length)await handle(q.shift(),q.length>6);busy=false}
+if(Q.has("clean"))document.head.append(el("style","","#tally,#state,#say,h1{display:none}")); // for filming: the captions are added later
 (async()=>{show(now);life(true);
  if(Q.has("replay")){const T=(await(await fetch("events.jsonl")).text()).trim().split("\n").map(JSON.parse).slice(+Q.get("from")||0,Q.has("to")?+Q.get("to"):undefined);const sp=+Q.get("replay")||1;for(let i=0;i<T.length;i++){if(i)await wait(Math.min(1800,(T[i].t-T[i-1].t)*1000/sp));await handle(T[i])}return}
  const S=await(await fetch("stones.json")).json();for(const s of S){stone(s).classList.add("up")}
