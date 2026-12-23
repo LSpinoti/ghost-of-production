@@ -1,0 +1,45 @@
+[
+ {
+  "id": 1,
+  "who": "shop",
+  "name": "Fezziwig Toys",
+  "patient": "Invoice Ninja v5.14.1",
+  "died": "2038-01-19",
+  "last_good": "2038-01-18",
+  "cause": "MariaDB 10.11 cannot handle dates past the 32-bit limit of 2038.",
+  "last_words": "This server doesn't support dates later than 2038",
+  "running_words": "mariadbd got signal 11",
+  "confirmed": "2026-12-23",
+  "history": [
+   {
+    "date": "2038-01-19",
+    "cause": "MariaDB 10.11 cannot handle dates past the 32-bit limit of 2038."
+   },
+   {
+    "date": "2106-02-06",
+    "dead": false,
+    "last_good": "2106-02-06",
+    "records": {
+     "clients": "6",
+     "invoices": "0",
+     "recurring_invoices": "6",
+     "payments": "0",
+     "users": "1",
+     "companies": "1",
+     "total billed": "NULL"
+    },
+    "last_words": null,
+    "repair": "b9689d267813",
+    "summary": "Upgraded MariaDB 10.11 to 11.8 LTS and ran its table upgrade. App code unchanged. On 2106-02-07 the database clock wraps to 1970.",
+    "alive_at": [
+     "2026-12-23",
+     "2038-01-19",
+     "2072-01-28",
+     "2106-02-06"
+    ]
+   }
+  ],
+  "status": "spared",
+  "spared_until": "2106-02-06"
+ }
+]

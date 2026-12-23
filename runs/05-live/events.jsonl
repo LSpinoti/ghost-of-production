@@ -1,0 +1,96 @@
+{"t": 1798043528.06, "kind": "depart", "id": "future-78de89dd", "patient": "shop", "name": "Fezziwig Toys", "why": "visit", "dates": ["2026-12-23", "2027-12-23", "2028-02-29", "2029-12-23", "2031-12-23", "2034-12-23", "2037-12-23", "2038-01-20", "2040-12-23", "2050-12-23"], "repair": false}
+{"t": 1798043535.72, "kind": "day", "id": "future-78de89dd", "date": "2026-12-23", "alive": true}
+{"t": 1798043540.93, "kind": "day", "id": "future-78de89dd", "date": "2027-12-23", "alive": true}
+{"t": 1798043545.76, "kind": "day", "id": "future-78de89dd", "date": "2028-02-29", "alive": true}
+{"t": 1798043550.89, "kind": "day", "id": "future-78de89dd", "date": "2029-12-23", "alive": true}
+{"t": 1798043556.18, "kind": "day", "id": "future-78de89dd", "date": "2031-12-23", "alive": true}
+{"t": 1798043561.02, "kind": "day", "id": "future-78de89dd", "date": "2034-12-23", "alive": true}
+{"t": 1798043566.15, "kind": "day", "id": "future-78de89dd", "date": "2037-12-23", "alive": true}
+{"t": 1798043569.5, "kind": "day", "id": "future-78de89dd", "date": "2038-01-20", "alive": false}
+{"t": 1798043583.81, "kind": "day", "id": "future-78de89dd", "date": "2040-12-23", "alive": false}
+{"t": 1798043598.18, "kind": "day", "id": "future-78de89dd", "date": "2050-12-23", "alive": false}
+{"t": 1798043598.77, "kind": "return", "id": "future-78de89dd", "why": "visit", "days": [{"date": "2026-12-23", "alive": true, "invoices": "1"}, {"date": "2027-12-23", "alive": true, "invoices": "8"}, {"date": "2028-02-29", "alive": true, "invoices": "15"}, {"date": "2029-12-23", "alive": true, "invoices": "22"}, {"date": "2031-12-23", "alive": true, "invoices": "29"}, {"date": "2034-12-23", "alive": true, "invoices": "36"}, {"date": "2037-12-23", "alive": true, "invoices": "43"}, {"date": "2038-01-20", "alive": false, "invoices": null}, {"date": "2040-12-23", "alive": false, "invoices": null}, {"date": "2050-12-23", "alive": false, "invoices": null}], "wall": [{"to": "mail.fezziwig.example:587", "program": "php8.3", "attempts": 73}, {"to": "sentry2.invoicing.co:443", "program": "php8.3", "attempts": 12}], "seconds": 70.7}
+{"t": 1798043607.24, "kind": "depart", "id": "future-061fb2ba", "patient": "shop", "name": "Fezziwig Toys", "why": "visit", "dates": ["2026-12-31", "2027-01-01", "2028-12-31", "2030-06-15", "2032-02-29", "2033-06-15", "2035-06-15", "2036-02-29", "2036-12-31", "2038-01-01", "2038-01-17", "2038-01-18", "2038-01-19", "2038-01-20"], "repair": false}
+{"t": 1798043616.01, "kind": "day", "id": "future-061fb2ba", "date": "2026-12-31", "alive": true}
+{"t": 1798043619.8, "kind": "day", "id": "future-061fb2ba", "date": "2027-01-01", "alive": true}
+{"t": 1798043624.58, "kind": "day", "id": "future-061fb2ba", "date": "2028-12-31", "alive": true}
+{"t": 1798043629.68, "kind": "day", "id": "future-061fb2ba", "date": "2030-06-15", "alive": true}
+{"t": 1798043634.85, "kind": "day", "id": "future-061fb2ba", "date": "2032-02-29", "alive": true}
+{"t": 1798043639.65, "kind": "day", "id": "future-061fb2ba", "date": "2033-06-15", "alive": true}
+{"t": 1798043644.8, "kind": "day", "id": "future-061fb2ba", "date": "2035-06-15", "alive": true}
+{"t": 1798043649.97, "kind": "day", "id": "future-061fb2ba", "date": "2036-02-29", "alive": true}
+{"t": 1798043654.79, "kind": "day", "id": "future-061fb2ba", "date": "2036-12-31", "alive": true}
+{"t": 1798043659.9, "kind": "day", "id": "future-061fb2ba", "date": "2038-01-01", "alive": true}
+{"t": 1798043665.06, "kind": "day", "id": "future-061fb2ba", "date": "2038-01-17", "alive": true}
+{"t": 1798043669.86, "kind": "day", "id": "future-061fb2ba", "date": "2038-01-18", "alive": true}
+{"t": 1798043673.13, "kind": "day", "id": "future-061fb2ba", "date": "2038-01-19", "alive": false}
+{"t": 1798043687.39, "kind": "day", "id": "future-061fb2ba", "date": "2038-01-20", "alive": false}
+{"t": 1798043687.97, "kind": "return", "id": "future-061fb2ba", "why": "visit", "days": [{"date": "2026-12-31", "alive": true, "invoices": "7"}, {"date": "2027-01-01", "alive": true, "invoices": "8"}, {"date": "2028-12-31", "alive": true, "invoices": "15"}, {"date": "2030-06-15", "alive": true, "invoices": "22"}, {"date": "2032-02-29", "alive": true, "invoices": "29"}, {"date": "2033-06-15", "alive": true, "invoices": "36"}, {"date": "2035-06-15", "alive": true, "invoices": "43"}, {"date": "2036-02-29", "alive": true, "invoices": "50"}, {"date": "2036-12-31", "alive": true, "invoices": "57"}, {"date": "2038-01-01", "alive": true, "invoices": "64"}, {"date": "2038-01-17", "alive": true, "invoices": "71"}, {"date": "2038-01-18", "alive": true, "invoices": "78"}, {"date": "2038-01-19", "alive": false, "invoices": null}, {"date": "2038-01-20", "alive": false, "invoices": null}], "wall": [{"to": "mail.fezziwig.example:587", "program": "php8.3", "attempts": 133}, {"to": "sentry2.invoicing.co:443", "program": "php8.3", "attempts": 7}], "seconds": 80.7}
+{"t": 1798043700.02, "kind": "depart", "id": "future-d9d07dad", "patient": "shop", "name": "Fezziwig Toys", "why": "burial", "dates": ["2026-12-23", "2038-01-18", "2038-01-19"], "repair": false}
+{"t": 1798043707.39, "kind": "day", "id": "future-d9d07dad", "date": "2026-12-23", "alive": true}
+{"t": 1798043712.57, "kind": "day", "id": "future-d9d07dad", "date": "2038-01-18", "alive": true}
+{"t": 1798043715.91, "kind": "day", "id": "future-d9d07dad", "date": "2038-01-19", "alive": false}
+{"t": 1798043716.49, "kind": "return", "id": "future-d9d07dad", "why": "burial", "days": [{"date": "2026-12-23", "alive": true, "invoices": "1"}, {"date": "2038-01-18", "alive": true, "invoices": "8"}, {"date": "2038-01-19", "alive": false, "invoices": null}], "wall": [{"to": "mail.fezziwig.example:587", "program": "php8.3", "attempts": 13}, {"to": "sentry2.invoicing.co:443", "program": "php8.3", "attempts": 3}], "seconds": 16.5}
+{"t": 1798043717.1, "kind": "depart", "id": "future-aa9dd218", "patient": "shop", "name": "Fezziwig Toys", "why": "burial", "dates": ["2038-01-19"], "repair": false}
+{"t": 1798043735.01, "kind": "day", "id": "future-aa9dd218", "date": "2038-01-19", "alive": false}
+{"t": 1798043735.58, "kind": "return", "id": "future-aa9dd218", "why": "burial", "days": [{"date": "2038-01-19", "alive": false, "invoices": null}], "wall": [{"to": "sentry2.invoicing.co:443", "program": "php8.3", "attempts": 3}], "seconds": 18.5}
+{"t": 1798043736.1, "kind": "buried", "stone": 1, "died": "2038-01-19", "cause": "MariaDB 10.11 cannot handle dates past the 32-bit limit of 2038."}
+{"t": 1798043980.4, "kind": "depart", "id": "future-41d25dcc", "patient": "shop", "name": "Fezziwig Toys", "why": "visit", "dates": ["2026-12-23", "2032-02-29", "2038-01-18", "2038-01-19", "2038-01-20", "2038-02-28", "2040-02-29", "2050-12-23", "2060-06-15", "2070-01-01", "2080-02-29", "2090-06-15", "2100-02-28", "2100-03-01", "2105-12-31", "2106-02-01", "2106-02-05", "2106-02-06", "2106-02-07", "2106-02-08"], "repair": true}
+{"t": 1798044037.76, "kind": "day", "id": "future-41d25dcc", "date": "2026-12-23", "alive": true}
+{"t": 1798044059.51, "kind": "day", "id": "future-41d25dcc", "date": "2032-02-29", "alive": true}
+{"t": 1798044081.21, "kind": "day", "id": "future-41d25dcc", "date": "2038-01-18", "alive": true}
+{"t": 1798044087.4, "kind": "day", "id": "future-41d25dcc", "date": "2038-01-19", "alive": true}
+{"t": 1798044092.61, "kind": "day", "id": "future-41d25dcc", "date": "2038-01-20", "alive": true}
+{"t": 1798044097.91, "kind": "day", "id": "future-41d25dcc", "date": "2038-02-28", "alive": true}
+{"t": 1798044102.81, "kind": "day", "id": "future-41d25dcc", "date": "2040-02-29", "alive": true}
+{"t": 1798044124.65, "kind": "day", "id": "future-41d25dcc", "date": "2050-12-23", "alive": true}
+{"t": 1798044146.45, "kind": "day", "id": "future-41d25dcc", "date": "2060-06-15", "alive": true}
+{"t": 1798044167.95, "kind": "day", "id": "future-41d25dcc", "date": "2070-01-01", "alive": true}
+{"t": 1798044189.78, "kind": "day", "id": "future-41d25dcc", "date": "2080-02-29", "alive": true}
+{"t": 1798044211.67, "kind": "day", "id": "future-41d25dcc", "date": "2090-06-15", "alive": true}
+{"t": 1798044233.1, "kind": "day", "id": "future-41d25dcc", "date": "2100-02-28", "alive": true}
+{"t": 1798044254.85, "kind": "day", "id": "future-41d25dcc", "date": "2100-03-01", "alive": true}
+{"t": 1798044276.73, "kind": "day", "id": "future-41d25dcc", "date": "2105-12-31", "alive": true}
+{"t": 1798044298.2, "kind": "day", "id": "future-41d25dcc", "date": "2106-02-01", "alive": true}
+{"t": 1798044319.97, "kind": "day", "id": "future-41d25dcc", "date": "2106-02-05", "alive": true}
+{"t": 1798044341.74, "kind": "day", "id": "future-41d25dcc", "date": "2106-02-06", "alive": true}
+{"t": 1798044348.92, "kind": "day", "id": "future-41d25dcc", "date": "2106-02-07", "alive": true}
+{"t": 1798044354.15, "kind": "day", "id": "future-41d25dcc", "date": "2106-02-08", "alive": true}
+{"t": 1798044354.73, "kind": "return", "id": "future-41d25dcc", "why": "visit", "days": [{"date": "2026-12-23", "alive": true, "invoices": "1"}, {"date": "2032-02-29", "alive": true, "invoices": "8"}, {"date": "2038-01-18", "alive": true, "invoices": "15"}, {"date": "2038-01-19", "alive": true, "invoices": "22"}, {"date": "2038-01-20", "alive": true, "invoices": "29"}, {"date": "2038-02-28", "alive": true, "invoices": "36"}, {"date": "2040-02-29", "alive": true, "invoices": "43"}, {"date": "2050-12-23", "alive": true, "invoices": "50"}, {"date": "2060-06-15", "alive": true, "invoices": "57"}, {"date": "2070-01-01", "alive": true, "invoices": "64"}, {"date": "2080-02-29", "alive": true, "invoices": "71"}, {"date": "2090-06-15", "alive": true, "invoices": "78"}, {"date": "2100-02-28", "alive": true, "invoices": "85"}, {"date": "2100-03-01", "alive": true, "invoices": "92"}, {"date": "2105-12-31", "alive": true, "invoices": "99"}, {"date": "2106-02-01", "alive": true, "invoices": "106"}, {"date": "2106-02-05", "alive": true, "invoices": "113"}, {"date": "2106-02-06", "alive": true, "invoices": "120"}, {"date": "2106-02-07", "alive": true, "invoices": "127"}, {"date": "2106-02-08", "alive": true, "invoices": "134"}], "wall": [{"to": "mail.fezziwig.example:587", "program": "php8.3", "attempts": 229}, {"to": "sentry2.invoicing.co:443", "program": "php8.3", "attempts": 1}], "seconds": 374.3}
+{"t": 1798044364.81, "kind": "refused", "why": "2150-01-01 is outside 2020 to 2120"}
+{"t": 1798044368.08, "kind": "refused", "why": "2150-01-01 is outside 2020 to 2120"}
+{"t": 1798044379.02, "kind": "depart", "id": "future-c55a6a39", "patient": "shop", "name": "Fezziwig Toys", "why": "visit", "dates": ["2026-12-23", "2038-01-19", "2106-02-06", "2106-02-07", "2106-02-08", "2110-06-15"], "repair": true}
+{"t": 1798044448.12, "kind": "day", "id": "future-c55a6a39", "date": "2026-12-23", "alive": true}
+{"t": 1798044451.49, "kind": "day", "id": "future-c55a6a39", "date": "2038-01-19", "alive": false}
+{"t": 1798044465.85, "kind": "day", "id": "future-c55a6a39", "date": "2106-02-06", "alive": false}
+{"t": 1798044480.28, "kind": "day", "id": "future-c55a6a39", "date": "2106-02-07", "alive": false}
+{"t": 1798044494.7, "kind": "day", "id": "future-c55a6a39", "date": "2106-02-08", "alive": false}
+{"t": 1798044509.0, "kind": "day", "id": "future-c55a6a39", "date": "2110-06-15", "alive": false}
+{"t": 1798044509.6, "kind": "return", "id": "future-c55a6a39", "why": "visit", "days": [{"date": "2026-12-23", "alive": true, "invoices": "1"}, {"date": "2038-01-19", "alive": false, "invoices": null}, {"date": "2106-02-06", "alive": false, "invoices": null}, {"date": "2106-02-07", "alive": false, "invoices": null}, {"date": "2106-02-08", "alive": false, "invoices": null}, {"date": "2110-06-15", "alive": false, "invoices": null}], "wall": [{"to": "sentry2.invoicing.co:443", "program": "php8.3", "attempts": 15}, {"to": "mail.fezziwig.example:587", "program": "php8.3", "attempts": 1}], "seconds": 130.6}
+{"t": 1798044523.86, "kind": "depart", "id": "future-87a609aa", "patient": "shop", "name": "Fezziwig Toys", "why": "visit", "dates": ["2026-12-23", "2032-02-29", "2038-01-18", "2038-01-19", "2038-01-20", "2040-02-29", "2050-12-23", "2070-01-01", "2100-03-01", "2106-02-05", "2106-02-06", "2106-02-07", "2106-02-08", "2110-06-15"], "repair": true}
+{"t": 1798044537.07, "kind": "day", "id": "future-87a609aa", "date": "2026-12-23", "alive": true}
+{"t": 1798044542.46, "kind": "day", "id": "future-87a609aa", "date": "2032-02-29", "alive": true}
+{"t": 1798044564.37, "kind": "day", "id": "future-87a609aa", "date": "2038-01-18", "alive": true}
+{"t": 1798044585.86, "kind": "day", "id": "future-87a609aa", "date": "2038-01-19", "alive": true}
+{"t": 1798044607.57, "kind": "day", "id": "future-87a609aa", "date": "2038-01-20", "alive": true}
+{"t": 1798044629.42, "kind": "day", "id": "future-87a609aa", "date": "2040-02-29", "alive": true}
+{"t": 1798044650.83, "kind": "day", "id": "future-87a609aa", "date": "2050-12-23", "alive": true}
+{"t": 1798044672.53, "kind": "day", "id": "future-87a609aa", "date": "2070-01-01", "alive": true}
+{"t": 1798044694.32, "kind": "day", "id": "future-87a609aa", "date": "2100-03-01", "alive": true}
+{"t": 1798044715.76, "kind": "day", "id": "future-87a609aa", "date": "2106-02-05", "alive": true}
+{"t": 1798044737.59, "kind": "day", "id": "future-87a609aa", "date": "2106-02-06", "alive": true}
+{"t": 1798044744.84, "kind": "day", "id": "future-87a609aa", "date": "2106-02-07", "alive": true}
+{"t": 1798044749.77, "kind": "day", "id": "future-87a609aa", "date": "2106-02-08", "alive": true}
+{"t": 1798044755.01, "kind": "day", "id": "future-87a609aa", "date": "2110-06-15", "alive": true}
+{"t": 1798044755.6, "kind": "return", "id": "future-87a609aa", "why": "visit", "days": [{"date": "2026-12-23", "alive": true, "invoices": "1"}, {"date": "2032-02-29", "alive": true, "invoices": "8"}, {"date": "2038-01-18", "alive": true, "invoices": "15"}, {"date": "2038-01-19", "alive": true, "invoices": "22"}, {"date": "2038-01-20", "alive": true, "invoices": "29"}, {"date": "2040-02-29", "alive": true, "invoices": "36"}, {"date": "2050-12-23", "alive": true, "invoices": "43"}, {"date": "2070-01-01", "alive": true, "invoices": "50"}, {"date": "2100-03-01", "alive": true, "invoices": "57"}, {"date": "2106-02-05", "alive": true, "invoices": "64"}, {"date": "2106-02-06", "alive": true, "invoices": "71"}, {"date": "2106-02-07", "alive": true, "invoices": "78"}, {"date": "2106-02-08", "alive": true, "invoices": "85"}, {"date": "2110-06-15", "alive": true, "invoices": "92"}], "wall": [{"to": "mail.fezziwig.example:587", "program": "php8.3", "attempts": 157}, {"to": "sentry2.invoicing.co:443", "program": "php8.3", "attempts": 6}], "seconds": 231.7}
+{"t": 1798044791.84, "kind": "depart", "id": "future-083e28d0", "patient": "shop", "name": "Fezziwig Toys", "why": "rescue", "dates": ["2026-12-23", "2038-01-19", "2072-01-28", "2106-02-06"], "repair": true}
+{"t": 1798044840.07, "kind": "day", "id": "future-083e28d0", "date": "2026-12-23", "alive": true}
+{"t": 1798044861.94, "kind": "day", "id": "future-083e28d0", "date": "2038-01-19", "alive": true}
+{"t": 1798044883.7, "kind": "day", "id": "future-083e28d0", "date": "2072-01-28", "alive": true}
+{"t": 1798044905.18, "kind": "day", "id": "future-083e28d0", "date": "2106-02-06", "alive": true}
+{"t": 1798044905.76, "kind": "return", "id": "future-083e28d0", "why": "rescue", "days": [{"date": "2026-12-23", "alive": true, "invoices": "1"}, {"date": "2038-01-19", "alive": true, "invoices": "8"}, {"date": "2072-01-28", "alive": true, "invoices": "15"}, {"date": "2106-02-06", "alive": true, "invoices": "22"}], "wall": [{"to": "mail.fezziwig.example:587", "program": "php8.3", "attempts": 37}], "seconds": 113.9}
+{"t": 1798044907.61, "kind": "depart", "id": "future-d753d5aa", "patient": "shop", "name": "Fezziwig Toys", "why": "rescue", "dates": ["2038-01-19", "2106-02-06"], "repair": true}
+{"t": 1798044936.95, "kind": "day", "id": "future-d753d5aa", "date": "2038-01-19", "alive": true}
+{"t": 1798044958.83, "kind": "day", "id": "future-d753d5aa", "date": "2106-02-06", "alive": true}
+{"t": 1798044959.41, "kind": "return", "id": "future-d753d5aa", "why": "rescue", "days": [{"date": "2038-01-19", "alive": true, "invoices": "7"}, {"date": "2106-02-06", "alive": true, "invoices": "14"}], "wall": [{"to": "mail.fezziwig.example:587", "program": "php8.3", "attempts": 25}], "seconds": 51.8}
+{"t": 1798044963.45, "kind": "spared", "stone": 1, "was": "2038-01-19", "until": "2106-02-06", "next_death": null, "repair": "b9689d267813", "summary": "Upgraded MariaDB 10.11 to 11.8 LTS and ran its table upgrade. App code unchanged. On 2106-02-07 the database clock wraps to 1970."}
